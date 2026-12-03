@@ -15,13 +15,13 @@ Prueba_tecnica/
 
 Instalación y Ejecución
 1) Instalar dependencias: 
-        pip install -r requirements.txt 
+        ```pip install -r requirements.txt``` 
 
 2) Configurar la API Key: creas un archivo .env y pegas tu api key
-        GEMINI_API_KEY= pegas tu api key aca
+        ```GEMINI_API_KEY= pegas tu api key aca```
 
 3) Ejecutas el agente
-        python agent.py
+        ```python agent.py```
 
 4) Ejecutas las evaluaciones: 
-        python eval.py
+        ```python eval.py```
