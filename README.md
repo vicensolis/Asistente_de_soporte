@@ -9,7 +9,7 @@ Prueba_tecnica/
 ├── eval.py             # Evaluación automatizada de políticas y formatos
 ├── questions.json      # Dataset de pruebas (casos normales, fuera de base, credenciales e inyección)
 ├── requirements.txt    # Dependencias del proyecto
-├── .env                # Variables de entorno (no versionado)
+├── .env                # Variables de entorno 
 └── README.md           # Documentación del proyecto
 ```
 
